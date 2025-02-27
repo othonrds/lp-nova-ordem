@@ -37,7 +37,7 @@ export default function Home() {
             <span className="text-[#f5f5f0]"> para advogados </span>
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-[#f5f5f0]">
-            Atuação no pré e pós venda do seu esritório. Veja como funciona:
+            Atendimento automatizado direto no seu Whatsapp com áudio e texto! Veja como funciona:
           </p>
           
           <div className="relative w-full max-w-3xl mx-auto aspect-video mb-10 bg-gray-900 rounded-lg overflow-hidden">

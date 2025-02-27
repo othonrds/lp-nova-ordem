@@ -5,8 +5,8 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'SábioAdv - Innovative Solutions',
-  description: 'Innovative solutions for your business needs',
+  title: 'SábioAdv - Atendimento com IA no Whatsapp',
+  description: 'Inteligência artificial avançada no atendimento do seu escritório!',
 };
 
 export default function RootLayout({
