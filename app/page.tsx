@@ -51,7 +51,7 @@ export default function Home() {
           </div>
           
           <Button className="bg-[#a3ff00] hover:bg-[#8ce600] text-black text-lg px-8 py-6 rounded-md">
-            Comece Agora
+            Teste por 7 dias!
           </Button>
         </div>
       </section>
@@ -60,7 +60,7 @@ export default function Home() {
       <section className="py-16 px-4 md:px-8 lg:px-16 bg-black/90">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-            <span className="text-[#f5f5f0]">Veja o somos </span> <span className="text-[#a3ff00]">capazes:</span>
+            <span className="text-[#f5f5f0]">Veja o que somos </span> <span className="text-[#a3ff00]">capazes:</span>
           </h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -83,13 +83,6 @@ export default function Home() {
               <span className="text-[#f5f5f0]">Sábio</span>
               <span className="text-[#a3ff00]">Adv</span>
             </h2>
-          </div>
-          
-          <div className="flex flex-col md:flex-row gap-4 md:gap-8 text-[#f5f5f0]">
-            <a href="#" className="hover:text-[#a3ff00] transition-colors">Sobre</a>
-            <a href="#" className="hover:text-[#a3ff00] transition-colors">Serviços</a>
-            <a href="#" className="hover:text-[#a3ff00] transition-colors">Portfólio</a>
-            <a href="#" className="hover:text-[#a3ff00] transition-colors">Contato</a>
           </div>
           
           <div className="mt-6 md:mt-0 text-sm text-[#f5f5f0]/70">
