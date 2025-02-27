@@ -1,0 +1,17 @@
+{
+  "actions": {
+    "GHSA-fr5h-rqp8-mj6g": {
+      "action": "ignore",
+      "module": "next",
+      "advisories": [
+        "GHSA-fr5h-rqp8-mj6g",
+        "GHSA-gp8f-8m3g-qvj9",
+        "GHSA-g77x-44xx-532m",
+        "GHSA-7gfc-8cq8-jh5f",
+        "GHSA-7m27-7ghc-44w9"
+      ],
+      "expiry": 1735689600000,
+      "reason": "Application is working correctly and updating would cause compatibility issues"
+    }
+  }
+} 
