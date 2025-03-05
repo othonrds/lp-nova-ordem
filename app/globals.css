@@ -80,3 +80,49 @@
     @apply bg-background text-foreground;
   }
 }
+
+@keyframes breathe {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-breathe {
+  animation: breathe 4s ease-in-out infinite alternate;
+}
+
+.no-controls {
+  --seek-backward-button: none;
+  --seek-forward-button: none;
+  --time-range: none;
+  --time-display: none;
+  --duration-display: none;
+  --captions-button: none;
+  --airplay-button: none;
+  --pip-button: none;
+  --playback-rate-button: none;
+  --rendition-menu-button: none;
+}
+
+/* Remove the aggressive hiding we added before */
+.no-controls mux-player::part(bottom-play-button),
+.no-controls mux-player::part(center-play-button):not(:focus-visible),
+.no-controls mux-player::part(controls),
+.no-controls mux-player::part(gesture-layer) {
+  opacity: initial;
+  pointer-events: initial;
+}
+
+.no-controls mux-player:not([playing])::part(center-play-button) {
+  opacity: initial;
+  pointer-events: initial;
+}
