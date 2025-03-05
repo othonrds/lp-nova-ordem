@@ -66,8 +66,11 @@ export default function Home() {
           
           {/* Call to action button - Only visible after delay */}
           {showDelayedContent && (
-            <Button className="bg-[#a3ff00] hover:bg-[#8ce600] text-black text-lg px-8 py-6 rounded-md animate-fade-in">
-              Teste por 7 dias!
+            <Button 
+              className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
+              onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+            >
+              Teste por 7 dias
             </Button>
           )}
         </div>
@@ -94,6 +97,16 @@ export default function Home() {
                   className="w-full h-full no-controls"
                 />
               </div>
+              
+              {/* Call to action button below video */}
+              <div className="flex justify-center mt-8">
+                <Button 
+                  className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
+                  onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+                >
+                  Teste por 7 dias
+                </Button>
+              </div>
             </div>
           </section>
 
@@ -104,11 +117,25 @@ export default function Home() {
                 <span className="text-[#ffffff]">Gerencie seu atendimento com nosso CRM Automatizado</span>
               </h2>
               <div className="rounded-lg overflow-hidden border border-[#a3ff00]/20">
-                <img 
-                  src="https://imagedelivery.net/xVIHcLAprA3z5a44SkpIlA/2d0a667f-faf0-4574-8320-818a5c500700/public" 
-                  alt="CRM Automatizado" 
+                <video 
+                  src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/34caaa1343c1d380c9cea4cc1d238f61/downloads/default.mp4"
                   className="w-full h-auto"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  controls={false}
                 />
+              </div>
+              
+              {/* Call to action button below video */}
+              <div className="mt-8 text-center">
+                <Button 
+                  className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
+                  onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+                >
+                  Teste por 7 dias
+                </Button>
               </div>
             </div>
           </section>
@@ -134,8 +161,8 @@ export default function Home() {
                 <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
                   <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">Quanto tempo leva para implementar?</h3>
                   <p className="text-[#f5f5f0]">
-                    A implementação é rápida e pode ser concluída em até 48 horas após o fornecimento das informações necessárias 
-                    sobre seu escritório e áreas de atuação.
+                    A implementação é rápida e pode ser concluída em menos de 5 minutos. Após o cadastro algumas perguntas serão feitas sobre seu escritório e áreas de atuação.
+                    E com base nisso seu assistente virtual estará pronto para atender seus clientes.
                   </p>
                 </div>
                 
@@ -165,6 +192,64 @@ export default function Home() {
                     escritório. A IA pode ser ajustada conforme suas preferências e necessidades específicas.
                   </p>
                 </div>
+                
+                {/* FAQ Item 6 */}
+                <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">A IA consegue atuar em qualquer área?</h3>
+                  <p className="text-[#f5f5f0]">
+                    Sim, nossa IA pode ser totalmente personalizada para qualquer área do direito.
+                  </p>
+                </div>
+                
+                {/* FAQ Item 7 */}
+                <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">A IA consegue consultar processos direto nos tribunais?</h3>
+                  <p className="text-[#f5f5f0]">
+                    Sim. Quando o cliente perguntar algo relativo ao andamento do processo, automaticamente nossa IA busca nos tribunais em tempo real através do CNJ cadastrado.
+                  </p>
+                </div>
+                
+                {/* FAQ Item 8 */}
+                <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">Posso otimizar meu assistente com o tempo?</h3>
+                  <p className="text-[#f5f5f0]">
+                    Com certeza! Na plataforma existe uma seção "Otimize sua IA" e lá você poderá explicar quais pontos precisam ser melhorados. Quanto mais você otimizar melhor ela ficará.
+                  </p>
+                </div>
+                
+                {/* FAQ Item 9 */}
+                <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">A IA consegue agendar automaticamente?</h3>
+                  <p className="text-[#f5f5f0]">
+                    Nossa IA é capaz de enviar um link para agendamento, como google ou calendly. Em breve teremos conexão automática com Google Agenda.
+                  </p>
+                </div>
+                
+                {/* FAQ Item 10 */}
+                <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">Como eu irei saber que um novo atendimento foi finalizado?</h3>
+                  <p className="text-[#f5f5f0]">
+                    Assim que nossa IA finaliza um atendimento, qualificando ou não o lead, você receberá no seu Whatsapp um resumo completo do atendimento para que o advogado especialista possa guiar o cliente para proxima etapa caso queira.
+                  </p>
+                </div>
+                
+                {/* FAQ Item 11 */}
+                <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">Ela recebe documentos?</h3>
+                  <p className="text-[#f5f5f0]">
+                    Sim, nossa IA é capaz de receber documentos e imagens pelo Whatsapp, e esses ficam salvos nas informações do cliente na plataforma.
+                  </p>
+                </div>
+              </div>
+              
+              {/* Call to action button below FAQ */}
+              <div className="mt-12 text-center">
+                <Button 
+                  className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
+                  onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+                >
+                  Teste por 7 dias
+                </Button>
               </div>
             </div>
           </section>
