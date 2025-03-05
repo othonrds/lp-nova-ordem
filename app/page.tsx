@@ -68,7 +68,7 @@ export default function Home() {
           {showDelayedContent && (
             <Button 
               className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-              onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+              onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
             >
               Teste por 7 dias
             </Button>
@@ -102,7 +102,7 @@ export default function Home() {
               <div className="flex justify-center mt-8">
                 <Button 
                   className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-                  onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+                  onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
                 >
                   Teste por 7 dias
                 </Button>
@@ -132,7 +132,7 @@ export default function Home() {
               <div className="mt-8 text-center">
                 <Button 
                   className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-                  onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+                  onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
                 >
                   Teste por 7 dias
                 </Button>
@@ -246,7 +246,7 @@ export default function Home() {
               <div className="mt-12 text-center">
                 <Button 
                   className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-                  onClick={() => window.open('http://plataforma.sabioadv.com.br', '_blank')}
+                  onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
                 >
                   Teste por 7 dias
                 </Button>
