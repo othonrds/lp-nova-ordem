@@ -17,18 +17,21 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <noscript>
-        <img 
-          height="1" 
-          width="1" 
-          style={{ display: 'none' }}
-          src="https://www.facebook.com/tr?id=565847617422221&ev=PageView&noscript=1"
-          alt=""
-        />
-      </noscript>
       <body className={inter.className}>
+        {/* Meta Pixel Code - noscript part */}
+        <noscript>
+          <img 
+            height="1" 
+            width="1" 
+            style={{ display: 'none' }}
+            src="https://www.facebook.com/tr?id=565847617422221&ev=PageView&noscript=1"
+            alt=""
+          />
+        </noscript>
+
         {children}
         
+        {/* Meta Pixel Code - script part */}
         <Script id="facebook-pixel" strategy="afterInteractive">
           {`
             !function(f,b,e,v,n,t,s)

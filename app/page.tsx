@@ -13,10 +13,10 @@ export default function Home() {
   useEffect(() => {
     setMounted(true);
     
-    // Set a 30-second timer to show the delayed content
+    // Set a 120-second timer to show the delayed content
     const timer = setTimeout(() => {
       setShowDelayedContent(true);
-    }, 30000); // 30 seconds in milliseconds
+    }, 120000); // 120 seconds in milliseconds
     
     // Clear the timer if the component unmounts
     return () => clearTimeout(timer);
@@ -233,13 +233,6 @@ export default function Home() {
                   </p>
                 </div>
                 
-                {/* FAQ Item 11 */}
-                <div className="border border-[#a3ff00]/20 rounded-lg p-6 hover:border-[#a3ff00] transition-all duration-300">
-                  <h3 className="text-xl font-semibold mb-3 text-[#a3ff00]">Ela recebe documentos?</h3>
-                  <p className="text-[#f5f5f0]">
-                    Sim, nossa IA é capaz de receber documentos e imagens pelo Whatsapp, e esses ficam salvos nas informações do cliente na plataforma.
-                  </p>
-                </div>
               </div>
               
               {/* Call to action button below FAQ */}
