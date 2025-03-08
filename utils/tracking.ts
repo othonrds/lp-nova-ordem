@@ -1,3 +1,4 @@
+// Tracking utility for SabioAdv - Updated for Cloudflare Pages
 import type { TrackingEvent } from '@/types/events';
 import { getUserId } from './userId';
 
