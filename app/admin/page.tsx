@@ -12,9 +12,19 @@ export default function AdminLogin() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     
-    if (password === process.env.NEXT_PUBLIC_ADMIN_PASSWORD) {
-      // Store authentication in cookie
-      document.cookie = 'sabioadv_admin_auth=true; path=/';
+    // Log for debugging (will remove in production)
+    console.log('Entered password:', password);
+    console.log('Expected password:', process.env.NEXT_PUBLIC_ADMIN_PASSWORD);
+    
+    // Clean up both passwords by removing any whitespace
+    const cleanPassword = password.trim();
+    const cleanExpectedPassword = process.env.NEXT_PUBLIC_ADMIN_PASSWORD?.trim() || '';
+    
+    if (cleanPassword === cleanExpectedPassword) {
+      // Store authentication in cookie with expiration
+      const expirationDate = new Date();
+      expirationDate.setHours(expirationDate.getHours() + 24); // 24 hour expiration
+      document.cookie = `sabioadv_admin_auth=true; path=/; expires=${expirationDate.toUTCString()}`;
       // Redirect to analytics
       router.push('/admin/analytics');
     } else {
