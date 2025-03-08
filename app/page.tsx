@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import { Play } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
 import MuxPlayer from '@mux/mux-player-react';
 import { trackEvent } from '@/utils/tracking';
 import { getUserId } from '@/utils/userId';
@@ -13,9 +13,11 @@ export default function Home() {
   const [showDelayedContent, setShowDelayedContent] = useState(false);
   const [hasTrackedPageView, setHasTrackedPageView] = useState(false);
   const [userId, setUserId] = useState<string>('');
+  const pageLoadTime = useRef(Date.now());
 
   useEffect(() => {
     setMounted(true);
+    pageLoadTime.current = Date.now();
     
     // Set the user ID
     setUserId(getUserId());
@@ -33,9 +35,10 @@ export default function Home() {
     return () => clearTimeout(timer);
   }, [hasTrackedPageView]);
 
-  // Track VSL play
+  // Track VSL play with time to play
   const handleVSLPlay = () => {
-    trackEvent('vsl_play');
+    const timeToPlay = Date.now() - pageLoadTime.current;
+    trackEvent('vsl_play', undefined, timeToPlay);
   };
 
   // Track AI video play
@@ -69,12 +72,12 @@ export default function Home() {
             </a>
           </div>
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="text-[#f5f5f0]">IA </span>
-            <span className="text-[#a3ff00]">personalizada</span>
-            <span className="text-[#f5f5f0]"> para advogados </span>
+            <span className="text-[#f5f5f0]">Veja como ativar uma </span>
+            <span className="text-[#a3ff00]">IA personalizada</span>
+            <span className="text-[#f5f5f0]"> agora </span>
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-[#f5f5f0]">
-            Veja como automatizar seu atendimento no Whatsapp com áudio e texto:
+            Diretamente no seu Whatsapp, atuando por áudio e texto:
           </p>
           
           <div className="relative w-full max-w-3xl mx-auto aspect-video mb-10 rounded-lg overflow-hidden">
@@ -260,9 +263,9 @@ export default function Home() {
                   <p className="text-[#f5f5f0]">
                     Assim que nossa IA finaliza um atendimento, qualificando ou não o lead, você receberá no seu Whatsapp um resumo completo do atendimento para que o advogado especialista possa guiar o cliente para proxima etapa caso queira.
                   </p>
-                </div>
+                    </div>
                 
-              </div>
+                  </div>
               
               {/* Call to action button below FAQ */}
               <div className="mt-12 text-center">

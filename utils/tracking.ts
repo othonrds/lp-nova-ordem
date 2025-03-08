@@ -13,7 +13,11 @@ const trackedEvents: Record<string, Set<string>> = {
 // For debugging
 console.log('Tracking module loaded');
 
-export async function trackEvent(event: TrackingEvent['event'], buttonLocation?: string) {
+export async function trackEvent(
+  event: TrackingEvent['event'], 
+  buttonLocation?: string,
+  timeToPlay?: number
+) {
   try {
     // Get the user ID
     const userId = getUserId();
@@ -40,7 +44,8 @@ export async function trackEvent(event: TrackingEvent['event'], buttonLocation?:
       event_type: event,
       button_location: buttonLocation || null,
       timestamp: new Date().toISOString(),
-      user_id: userId
+      user_id: userId,
+      time_to_play: timeToPlay || null
     };
 
     console.log('Sending data to Supabase:', data);
