@@ -5,22 +5,49 @@ import Image from "next/image";
 import { Play } from "lucide-react";
 import { useEffect, useState } from "react";
 import MuxPlayer from '@mux/mux-player-react';
+import { trackEvent } from '@/utils/tracking';
+import { getUserId } from '@/utils/userId';
 
 export default function Home() {
   const [mounted, setMounted] = useState(false);
   const [showDelayedContent, setShowDelayedContent] = useState(false);
+  const [hasTrackedPageView, setHasTrackedPageView] = useState(false);
+  const [userId, setUserId] = useState<string>('');
 
   useEffect(() => {
     setMounted(true);
     
-    // Set a 120-second timer to show the delayed content
+    // Set the user ID
+    setUserId(getUserId());
+    
+    // Track page view only once
+    if (!hasTrackedPageView) {
+      trackEvent('pageview');
+      setHasTrackedPageView(true);
+    }
+    
     const timer = setTimeout(() => {
       setShowDelayedContent(true);
-    }, 120000); // 120 seconds in milliseconds
+    }, 120000);
     
-    // Clear the timer if the component unmounts
     return () => clearTimeout(timer);
-  }, []);
+  }, [hasTrackedPageView]);
+
+  // Track VSL play
+  const handleVSLPlay = () => {
+    trackEvent('vsl_play');
+  };
+
+  // Track AI video play
+  const handleAIVideoPlay = () => {
+    trackEvent('ai_video_play');
+  };
+
+  // Track button clicks with location
+  const handleButtonClick = (location: string) => {
+    trackEvent('button_click', location);
+    window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank');
+  };
 
   if (!mounted) {
     return null;
@@ -53,6 +80,7 @@ export default function Home() {
           <div className="relative w-full max-w-3xl mx-auto aspect-video mb-10 rounded-lg overflow-hidden">
             {/* Mux Video Player */}
             <MuxPlayer
+              onPlay={handleVSLPlay}
               playbackId="j2dSPcyEX2OFUv01X5as8CJXx7qUJLDVPSjMstAnEuSc"
               metadataVideoTitle="SábioAdv Demo"
               metadata-viewer-user-id="visitor"
@@ -68,7 +96,7 @@ export default function Home() {
           {showDelayedContent && (
             <Button 
               className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-              onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
+              onClick={() => handleButtonClick('hero_section')}
             >
               Teste por 7 dias
             </Button>
@@ -88,6 +116,7 @@ export default function Home() {
               
               <div className="relative w-full max-w-md mx-auto aspect-[9/16] mb-6 rounded-lg overflow-hidden shadow-lg shadow-[#a3ff00]/20">
                 <MuxPlayer
+                  onPlay={handleAIVideoPlay}
                   playbackId="omtSLIsqaD7X4ECy5vyo13MtBCdzP4HLsftBr6v7Qjs"
                   metadataVideoTitle="Mensagem da IA"
                   metadata-viewer-user-id="visitor"
@@ -102,7 +131,7 @@ export default function Home() {
               <div className="flex justify-center mt-8">
                 <Button 
                   className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-                  onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
+                  onClick={() => handleButtonClick('below_ai_video')}
                 >
                   Teste por 7 dias
                 </Button>
@@ -132,7 +161,7 @@ export default function Home() {
               <div className="mt-8 text-center">
                 <Button 
                   className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-                  onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
+                  onClick={() => handleButtonClick('crm_section')}
                 >
                   Teste por 7 dias
                 </Button>
@@ -239,7 +268,7 @@ export default function Home() {
               <div className="mt-12 text-center">
                 <Button 
                   className="bg-[#a3ff00] hover:bg-[#a3ff00]/80 text-black font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 shadow-lg hover:shadow-xl"
-                  onClick={() => window.open('http://plataforma.sabioadv.com.br/signup-vsl', '_blank')}
+                  onClick={() => handleButtonClick('faq_section')}
                 >
                   Teste por 7 dias
                 </Button>
