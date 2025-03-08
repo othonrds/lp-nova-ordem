@@ -4,6 +4,9 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Button } from "@/components/ui/button";
 
+// Get the admin password from environment variable
+const ADMIN_PASSWORD = process.env.NEXT_PUBLIC_ADMIN_PASSWORD || '';
+
 export default function AdminLogin() {
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
@@ -14,17 +17,17 @@ export default function AdminLogin() {
     
     // Log for debugging (will remove in production)
     console.log('Entered password:', password);
-    console.log('Expected password:', process.env.NEXT_PUBLIC_ADMIN_PASSWORD);
+    console.log('Admin password available:', !!ADMIN_PASSWORD);
     
     // Clean up both passwords by removing any whitespace
     const cleanPassword = password.trim();
-    const cleanExpectedPassword = process.env.NEXT_PUBLIC_ADMIN_PASSWORD?.trim() || '';
+    const cleanExpectedPassword = ADMIN_PASSWORD.trim();
     
     if (cleanPassword === cleanExpectedPassword) {
       // Store authentication in cookie with expiration
       const expirationDate = new Date();
       expirationDate.setHours(expirationDate.getHours() + 24); // 24 hour expiration
-      document.cookie = `sabioadv_admin_auth=true; path=/; expires=${expirationDate.toUTCString()}`;
+      document.cookie = `sabioadv_admin_auth=true; path=/; expires=${expirationDate.toUTCString()}; Secure; SameSite=Strict`;
       // Redirect to analytics
       router.push('/admin/analytics');
     } else {
