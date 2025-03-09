@@ -30,7 +30,7 @@ export default function Home() {
     
     const timer = setTimeout(() => {
       setShowDelayedContent(true);
-    }, 170000);
+    }, 160000);
     
     return () => clearTimeout(timer);
   }, [hasTrackedPageView]);
