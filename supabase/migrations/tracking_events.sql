@@ -6,7 +6,7 @@ CREATE TABLE IF NOT EXISTS tracking_events (
   timestamp TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   user_id TEXT,
-  time_to_play INTEGER -- Time in milliseconds from page load to VSL play
+  "timeToPlay" INTEGER -- Time in milliseconds from page load to VSL play
 );
 
 -- Create index for faster queries

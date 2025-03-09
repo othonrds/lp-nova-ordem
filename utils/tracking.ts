@@ -45,7 +45,7 @@ export async function trackEvent(
       button_location: buttonLocation || null,
       timestamp: new Date().toISOString(),
       user_id: userId,
-      time_to_play: timeToPlay || null
+      timeToPlay: timeToPlay || null
     };
 
     console.log('Sending data to Supabase:', data);
