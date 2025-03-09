@@ -30,7 +30,7 @@ export default function Home() {
     
     const timer = setTimeout(() => {
       setShowDelayedContent(true);
-    }, 120000);
+    }, 170000);
     
     return () => clearTimeout(timer);
   }, [hasTrackedPageView]);
@@ -71,8 +71,8 @@ export default function Home() {
               />
             </a>
           </div>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            <span className="text-[#f5f5f0]">Veja como ativar uma </span>
+          <h1 className="text-3xl md:text-5xl font-bold mb-6">
+            <span className="text-[#f5f5f0]">Veja como ativar sua </span>
             <span className="text-[#a3ff00]">IA personalizada</span>
             <span className="text-[#f5f5f0]"> agora </span>
           </h1>
@@ -90,7 +90,7 @@ export default function Home() {
               primary-color="#ffffff"
               secondary-color="#000000"
               accent-color="#7bfe10"
-              className="w-full h-full no-controls"
+              className="w-full h-full time-only-controls"
               poster="https://imagedelivery.net/xVIHcLAprA3z5a44SkpIlA/2ef2bdf6-83bc-4aa8-b5e5-36811c417900/public"
             />
           </div>
@@ -126,7 +126,7 @@ export default function Home() {
                   primary-color="#ffffff"
                   secondary-color="#000000"
                   accent-color="#a3ff00"
-                  className="w-full h-full no-controls"
+                  className="w-full h-full time-only-controls"
                 />
               </div>
               
@@ -175,7 +175,7 @@ export default function Home() {
           {/* FAQ Section */}
           <section className="py-16 px-4 md:px-8 lg:px-16 bg-black/90 animate-fade-in">
             <div className="max-w-3xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
+              <h2 className="text-2xl md:text-3xl font-bold mb-12 text-center">
                 <span className="text-[#f5f5f0]">Perguntas </span> <span className="text-[#f5f5f0]">Frequentes</span>
               </h2>
               
@@ -263,9 +263,8 @@ export default function Home() {
                   <p className="text-[#f5f5f0]">
                     Assim que nossa IA finaliza um atendimento, qualificando ou não o lead, você receberá no seu Whatsapp um resumo completo do atendimento para que o advogado especialista possa guiar o cliente para proxima etapa caso queira.
                   </p>
-                    </div>
-                
-                  </div>
+                </div>
+              </div>
               
               {/* Call to action button below FAQ */}
               <div className="mt-12 text-center">

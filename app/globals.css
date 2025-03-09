@@ -127,6 +127,50 @@
   pointer-events: initial;
 }
 
+/* Time-only controls - shows time but prevents seeking */
+.time-only-controls {
+  --seek-backward-button: none;
+  --seek-forward-button: none;
+  --captions-button: none;
+  --airplay-button: none;
+  --pip-button: none;
+  --playback-rate-button: none;
+  --rendition-menu-button: none;
+  /* Make sure time and duration are visible */
+  --time-display: initial;
+  --duration-display: initial;
+  /* Remove the progress bar completely */
+  --time-range: none;
+}
+
+/* Make sure the time display is visible and styled properly */
+.time-only-controls mux-player::part(time-display),
+.time-only-controls mux-player::part(duration-display) {
+  opacity: 1;
+  color: white;
+  font-size: 14px;
+}
+
+/* Position the time display nicely */
+.time-only-controls mux-player::part(bottom-controls) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 0;
+}
+
+/* Add a separator between current time and duration */
+.time-only-controls mux-player::part(time-display)::after {
+  content: " / ";
+  margin: 0 4px;
+}
+
+/* Ensure the controls container is visible */
+.time-only-controls mux-player::part(controls) {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
 /* Custom DatePicker Styles */
 .react-datepicker {
   font-family: inherit !important;
