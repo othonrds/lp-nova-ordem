@@ -84,7 +84,7 @@ export default function Home() {
             {/* Mux Video Player */}
             <MuxPlayer
               onPlay={handleVSLPlay}
-              playbackId="j2dSPcyEX2OFUv01X5as8CJXx7qUJLDVPSjMstAnEuSc"
+              playbackId="BCjLhRAKaIhptc02w00qEZrfMvepc2w0002L6VWgH1fTuM00"
               metadataVideoTitle="SábioAdv Demo"
               metadata-viewer-user-id="visitor"
               primary-color="#ffffff"
