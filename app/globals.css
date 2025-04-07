@@ -137,8 +137,8 @@
   --playback-rate-button: none;
   --rendition-menu-button: none;
   /* Make sure time and duration are visible */
-  --time-display: initial !important;
-  --duration-display: initial !important;
+  --time-display: block !important;
+  --duration-display: block !important;
   /* Remove the progress bar completely */
   --time-range: none;
 }
@@ -150,6 +150,8 @@
   color: white !important;
   font-size: 14px !important;
   display: block !important;
+  visibility: visible !important;
+  transform: none !important;
 }
 
 /* Position the time display nicely */
@@ -161,7 +163,13 @@
   opacity: 1 !important;
   pointer-events: auto !important;
   transform: none !important;
+  visibility: visible !important;
   background: linear-gradient(to top, rgba(0,0,0,0.7), transparent) !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 100 !important;
 }
 
 /* Add a separator between current time and duration */
@@ -169,6 +177,8 @@
   content: " / " !important;
   margin: 0 4px !important;
   display: inline !important;
+  opacity: 1 !important;
+  visibility: visible !important;
 }
 
 /* Ensure the controls container is visible */
@@ -177,24 +187,44 @@
   pointer-events: auto !important;
   visibility: visible !important;
   display: flex !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 100 !important;
 }
 
 /* Force controls to be visible on mobile */
 @media (max-width: 768px) {
+  .time-only-controls mux-player {
+    --controls-backdrop-color: transparent !important;
+  }
+
   .time-only-controls mux-player::part(controls) {
     opacity: 1 !important;
     transform: none !important;
     visibility: visible !important;
+    display: flex !important;
+    pointer-events: none !important;
   }
   
   .time-only-controls mux-player::part(bottom-controls) {
     transform: none !important;
     opacity: 1 !important;
+    visibility: visible !important;
+    display: flex !important;
+    pointer-events: none !important;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent) !important;
   }
   
   .time-only-controls mux-player::part(time-display),
   .time-only-controls mux-player::part(duration-display) {
     font-size: 12px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
+    color: white !important;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8) !important;
   }
 }
 
