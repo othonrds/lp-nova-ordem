@@ -137,8 +137,8 @@
   --playback-rate-button: none;
   --rendition-menu-button: none;
   /* Make sure time and duration are visible */
-  --time-display: initial;
-  --duration-display: initial;
+  --time-display: initial !important;
+  --duration-display: initial !important;
   /* Remove the progress bar completely */
   --time-range: none;
 }
@@ -146,29 +146,56 @@
 /* Make sure the time display is visible and styled properly */
 .time-only-controls mux-player::part(time-display),
 .time-only-controls mux-player::part(duration-display) {
-  opacity: 1;
-  color: white;
-  font-size: 14px;
+  opacity: 1 !important;
+  color: white !important;
+  font-size: 14px !important;
+  display: block !important;
 }
 
 /* Position the time display nicely */
 .time-only-controls mux-player::part(bottom-controls) {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 8px 0;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 8px 0 !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  transform: none !important;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent) !important;
 }
 
 /* Add a separator between current time and duration */
 .time-only-controls mux-player::part(time-display)::after {
-  content: " / ";
-  margin: 0 4px;
+  content: " / " !important;
+  margin: 0 4px !important;
+  display: inline !important;
 }
 
 /* Ensure the controls container is visible */
 .time-only-controls mux-player::part(controls) {
   opacity: 1 !important;
   pointer-events: auto !important;
+  visibility: visible !important;
+  display: flex !important;
+}
+
+/* Force controls to be visible on mobile */
+@media (max-width: 768px) {
+  .time-only-controls mux-player::part(controls) {
+    opacity: 1 !important;
+    transform: none !important;
+    visibility: visible !important;
+  }
+  
+  .time-only-controls mux-player::part(bottom-controls) {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  
+  .time-only-controls mux-player::part(time-display),
+  .time-only-controls mux-player::part(duration-display) {
+    font-size: 12px !important;
+  }
 }
 
 /* Custom DatePicker Styles */
