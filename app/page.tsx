@@ -7,6 +7,7 @@ import { useEffect, useState, useRef } from "react";
 import MuxPlayer from '@mux/mux-player-react';
 import { trackEvent } from '@/utils/tracking';
 import { getUserId } from '@/utils/userId';
+import { CustomerTestimonials } from './components/CustomerTestimonials';
 
 export default function Home() {
   const [mounted, setMounted] = useState(false);
@@ -171,6 +172,9 @@ export default function Home() {
               </div>
             </div>
           </section>
+
+          {/* Customer Testimonials - Now part of delayed content */}
+          <CustomerTestimonials />
 
           {/* FAQ Section */}
           <section className="py-16 px-4 md:px-8 lg:px-16 bg-black/90 animate-fade-in">
