@@ -151,7 +151,7 @@ export default function Home() {
               </h2>
               <div className="rounded-lg overflow-hidden border border-[#a3ff00]/20">
                 <video 
-                  src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/34caaa1343c1d380c9cea4cc1d238f61/downloads/default.mp4"
+                  src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/ccf8a98a2e9942b235f5210c574530b0/downloads/default.mp4"
                   className="w-full h-auto"
                   autoPlay
                   muted
