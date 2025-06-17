@@ -17,10 +17,10 @@ export function CustomerTestimonials() {
                   className="w-full h-full rounded-lg object-cover"
                   controls
                   preload="none"
-                  poster="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/fe384d12dcb4c4cd862277d4a8a435da/thumbnails/thumbnail.jpg"
+                  poster="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/22757a266314162832fb53fd9a38615f/thumbnails/thumbnail.jpg"
                 >
                   <source 
-                    src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/fe384d12dcb4c4cd862277d4a8a435da/downloads/default.mp4"
+                    src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/22757a266314162832fb53fd9a38615f/downloads/default.mp4"
                     type="video/mp4"
                   />
                   Seu navegador não suporta o elemento de vídeo.
@@ -36,10 +36,10 @@ export function CustomerTestimonials() {
                   className="w-full h-full rounded-lg object-cover"
                   controls
                   preload="none"
-                  poster="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/834c8f70ace43f41a44d4f92700a73f4/thumbnails/thumbnail.jpg"
+                  poster="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/f691c4192e7dd997022d2816ac40a917/thumbnails/thumbnail.jpg"
                 >
                   <source
-                    src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/834c8f70ace43f41a44d4f92700a73f4/downloads/default.mp4"
+                    src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/f691c4192e7dd997022d2816ac40a917/downloads/default.mp4"
                     type="video/mp4"
                   />
                   Seu navegador não suporta o elemento de vídeo.
@@ -55,10 +55,10 @@ export function CustomerTestimonials() {
                   className="w-full h-full rounded-lg object-cover"
                   controls
                   preload="none"
-                  poster="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/a7304a1c6e59f9c7c3fd048cf704162c/thumbnails/thumbnail.jpg"
+                  poster="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/b1f3a5b7b260c81345261067639928bd/thumbnails/thumbnail.jpg"
                 >
                   <source
-                    src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/a7304a1c6e59f9c7c3fd048cf704162c/downloads/default.mp4"
+                    src="https://customer-ewz4jndi2iwx6p5r.cloudflarestream.com/b1f3a5b7b260c81345261067639928bd/downloads/default.mp4"
                     type="video/mp4"
                   />
                   Seu navegador não suporta o elemento de vídeo.
