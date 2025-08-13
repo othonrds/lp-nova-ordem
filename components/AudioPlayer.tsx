@@ -278,9 +278,9 @@ export default function AudioPlayer() {
   };
 
   return (
-    <div className="w-full max-w-3xl mx-auto bg-black/50 p-6 rounded-lg border border-[#a3ff00]/20">
+    <div className="w-full max-w-3xl mx-auto bg-black/50 p-6 rounded-lg border border-[#D4AF37]/20">
       <h2 className="text-2xl md:text-3xl font-bold mb-4 text-center">
-        <span className="text-[#a3ff00]">Nossa IA tem um recado pra você:</span>
+        <span className="text-[#D4AF37]">Nossa IA tem um recado pra você:</span>
       </h2>
       
       {/* Animated GIF with looping effect */}
@@ -304,14 +304,14 @@ export default function AudioPlayer() {
       </div>
       
       <div className="flex items-center justify-between mb-2">
-        <span className="text-[#f5f5f0]">{formatTime(currentTime)}</span>
+        <span className="text-[#D4AF37]">{formatTime(currentTime)}</span>
         <button 
           onClick={togglePlayPause}
-          className="bg-[#a3ff00] hover:bg-[#8ce600] text-black font-medium px-4 py-2 rounded-full"
+          className="bg-[#D4AF37] hover:bg-[#B8860B] text-black font-medium px-4 py-2 rounded-full"
         >
           {isPlaying ? 'Pausar' : 'Reproduzir'}
         </button>
-        <span className="text-[#f5f5f0]">{formatTime(duration)}</span>
+        <span className="text-[#D4AF37]">{formatTime(duration)}</span>
       </div>
       
       <input
@@ -320,7 +320,7 @@ export default function AudioPlayer() {
         max={duration || 0}
         value={currentTime}
         onChange={handleTimeChange}
-        className="w-full h-2 bg-[#f5f5f0]/20 rounded-full appearance-none cursor-pointer [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-3 [&::-webkit-slider-thumb]:h-3 [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-[#a3ff00]"
+        className="w-full h-2 bg-[#D4AF37]/20 rounded-full appearance-none cursor-pointer [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:w-3 [&::-webkit-slider-thumb]:h-3 [&::-webkit-slider-thumb]:rounded-full [&::-webkit-slider-thumb]:bg-[#D4AF37]"
       />
       
       <audio ref={audioRef} src="/audio_bia.mp3" preload="metadata" />

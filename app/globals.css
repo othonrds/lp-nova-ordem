@@ -253,7 +253,7 @@
 
 .react-datepicker__day--selected,
 .react-datepicker__day--keyboard-selected {
-  background-color: #a3ff00 !important;
+  background-color: #D4AF37 !important;
   color: black !important;
 }
 
@@ -262,7 +262,7 @@
 }
 
 .react-datepicker__navigation-icon::before {
-  border-color: #a3ff00 !important;
+  border-color: #D4AF37 !important;
 }
 
 .react-datepicker__today-button {
