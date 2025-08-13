@@ -72,6 +72,9 @@ export default function Analytics() {
   const router = useRouter();
 
   useEffect(() => {
+    // Check if we're in the browser and if Supabase is configured
+    if (typeof window === 'undefined') return;
+    
     // Check authentication
     const isAuthenticated = document.cookie.includes('sabioadv_admin_auth=true');
     if (!isAuthenticated) {
@@ -82,6 +85,9 @@ export default function Analytics() {
   }, [startDate, endDate, router]);
 
   const fetchData = async () => {
+    // Only run in browser
+    if (typeof window === 'undefined') return;
+    
     try {
       setLoading(true);
       
