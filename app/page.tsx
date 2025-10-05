@@ -106,75 +106,111 @@ export default function Home() {
       {/* Delayed Content - Only visible after 30 seconds */}
       {showDelayedContent && (
         <>
-          {/* Topics Section */}
+          {/* Modules Section */}
           <section className="py-16 px-4 md:px-8 lg:px-16 bg-black animate-fade-in">
             <div className="max-w-6xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-                <span className="text-[#D4AF37]">Tópicos Principais da Nova Ordem dos Advogados</span>
+                <span className="text-[#D4AF37]">⚖️ DOMINE O JOGO ANTES QUE OS OUTROS ENTENDAM AS REGRAS</span>
               </h2>
               
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                {/* Tópico 1 */}
+              <div className="space-y-8">
+                {/* Module 1 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">1. A Verdade Oculta sobre o Mercado Jurídico</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Por que a advocacia atual favorece "jogadores" e não apenas técnicos. O erro de operar no tabuleiro antigo.
+                  <h3 className="text-xl font-semibold mb-4 text-white">🚀 O Funil de 3 Peças</h3>
+                  <p className="text-[#D4AF37]">
+                    A estrutura validada por mais de 4.000 advogados que captam clientes todos os dias — sem depender de indicação, sem quebrar o código de ética e sem gastar fortunas em anúncios.
+                    <br/><br/>
+                    Se o seu escritório ainda vive de sorte, você está jogando no modo difícil.
                   </p>
                 </div>
                 
-                {/* Tópico 2 */}
+                {/* Module 2 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">2. O Núcleo de 20% das Ações que Geram 80% dos Resultados</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Foco nas engrenagens: Google Ads, Meta Ads e Landing Pages de alta conversão. Integração com remarketing inteligente.
+                  <h3 className="text-xl font-semibold mb-4 text-white">💼 60+ Teses de Caixa Rápido</h3>
+                  <p className="text-[#D4AF37]">
+                    Teses jurídicas prontas para gerar lucro antes da sentença — testadas, validadas e replicáveis.
+                    <br/><br/>
+                    Enquanto uns esperam a decisão, outros já estão faturando.
                   </p>
                 </div>
                 
-                {/* Tópico 3 */}
+                {/* Module 3 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">3. Marketing Jurídico Sustentado por Caixa Imediato</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Mapeamento de 60+ teses jurídicas validadas para gerar lucro antes da sentença. Estratégias para previsibilidade e escala.
+                  <h3 className="text-xl font-semibold mb-4 text-white">🧩 O Script de 4 Etapas</h3>
+                  <p className="text-[#D4AF37]">
+                    O método que aumentou em até 77% a conversão de escritórios tradicionais — natural, leve e impossível de ignorar.
+                    <br/><br/>
+                    Não é sobre falar mais. É sobre conduzir melhor.
                   </p>
                 </div>
                 
-                {/* Tópico 4 */}
+                {/* Module 4 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">4. O Script de 4 Etapas para Anúncios Irresistíveis</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Transformando qualquer tese em produto jurídico de alta conversão.
+                  <h3 className="text-xl font-semibold mb-4 text-white">🔒 A Estratégia Velada das Teses Casadas</h3>
+                  <p className="text-[#D4AF37]">
+                    A fórmula usada pelos escritórios que triplicaram o valor médio de honorários.
+                    <br/><br/>
+                    Uma tese convence. Duas, casadas com estratégia, transformam o faturamento.
                   </p>
                 </div>
                 
-                {/* Tópico 5 */}
+                {/* Module 5 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">5. Venda de Soluções Completas e Teses Casadas</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Estratégia para multiplicar contratos no mesmo atendimento. Exemplos práticos: família e trabalhista.
+                  <h3 className="text-xl font-semibold mb-4 text-white">🧠 A Mentalidade Comercial do Advogado Moderno</h3>
+                  <p className="text-[#D4AF37]">
+                    Vender com ética é obrigação profissional. Entenda por que os advogados que dominam essa mentalidade estão anos à frente do mercado.
+                    <br/><br/>
+                    Ética e lucro andam juntos.
                   </p>
                 </div>
                 
-                {/* Tópico 6 */}
+                {/* Module 6 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">6. Visão Sistêmica e Aumento do Valor por Cliente</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Como elevar honorários e reduzir dependência de volume de processos.
+                  <h3 className="text-xl font-semibold mb-4 text-white">💡 Como Ser Escolhido Sem Concorrer Por Preço</h3>
+                  <p className="text-[#D4AF37]">
+                    Posicionamento simples e estratégico para fazer o cliente querer você — não um orçamento.
+                    <br/><br/>
+                    Quem domina o branding, domina o mercado.
                   </p>
                 </div>
                 
-                {/* Tópico 7 */}
+                {/* Module 7 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">7. Uso Estratégico de Inteligência Artificial</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Pilar 1 – Produção Jurídica Inteligente: peças prontas, jurisprudência, estratégia e análise documental. Pilar 2 – Atendimento Automatizado no WhatsApp.
+                  <h3 className="text-xl font-semibold mb-4 text-white">🔥 Como Gerar Demanda Sem Fazer Propaganda Proibida</h3>
+                  <p className="text-[#D4AF37]">
+                    Estratégias éticas e eficazes para atrair clientes naturalmente.
+                    <br/><br/>
+                    A prospecção passiva é o novo ativo.
                   </p>
                 </div>
                 
-                {/* Tópico 8 */}
+                {/* Module 8 */}
                 <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
-                  <h3 className="text-lg font-semibold mb-4 text-white">8. Domínio do Novo Jogo</h3>
-                  <p className="text-[#D4AF37] text-sm">
-                    Mentalidade e posicionamento para não ser engolido pelo mercado.
+                  <h3 className="text-xl font-semibold mb-4 text-white">🎯 Como Conduzir a Conversa Para o "Sim"</h3>
+                  <p className="text-[#D4AF37]">
+                    Um roteiro leve e natural para fechar contratos sem parecer vendedor.
+                    <br/><br/>
+                    O segredo não é o que você fala. É como você conduz.
+                  </p>
+                </div>
+                
+                {/* Module 9 */}
+                <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-4 text-white">🌱 Pós-Atendimento Que Vende Sozinho</h3>
+                  <p className="text-[#D4AF37]">
+                    Transforme cada cliente em um divulgador silencioso do seu nome.
+                    <br/><br/>
+                    Nenhum anúncio supera um cliente encantado.
+                  </p>
+                </div>
+                
+                {/* Module 10 */}
+                <div className="bg-black/40 border border-[#D4AF37]/20 rounded-lg p-6 hover:border-[#D4AF37] transition-all duration-300">
+                  <h3 className="text-xl font-semibold mb-4 text-white">🤖 A Revolução Invisível</h3>
+                  <p className="text-[#D4AF37]">
+                    Aplicando IA de forma sistêmica com o maior ecossistema jurídico de IA do Brasil — LawX + SábioADV, com mais de 50.000 advogados impactados.
+                    <br/><br/>
+                    Você pode continuar competindo com esforço… ou liderar com inteligência.
                   </p>
                 </div>
               </div>
